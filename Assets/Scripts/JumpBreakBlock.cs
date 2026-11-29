@@ -12,11 +12,9 @@ public class JumpBreakBlock : MonoBehaviour
     {
         if (!collision.gameObject.CompareTag("Player")) return;
 
-        // Check if the player landed on top of the block
         bool landedOnTop = false;
         foreach (ContactPoint2D contact in collision.contacts)
         {
-            // A normal pointing downward (y < -0.5) means the other object hit from above
             if (contact.normal.y < -0.5f)
             {
                 landedOnTop = true;
