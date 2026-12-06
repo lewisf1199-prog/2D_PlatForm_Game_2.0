@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 5361074020226618956}
   - component: {fileID: 690686013935214611}
   - component: {fileID: 7429203297571862489}
+  - component: {fileID: 1564977623959976769}
   m_Layer: 0
   m_Name: Block
   m_TagString: Untagged
@@ -83,7 +84,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0, g: 0, b: 1, a: 1}
+  m_Color: {r: 0, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -139,51 +140,19 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.1, y: 1.1}
   m_EdgeRadius: 0
---- !u!1 &4449285730415164964
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 4832868617113704025}
-  - component: {fileID: 1479033192137880944}
-  m_Layer: 0
-  m_Name: JumpBreakBlock
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &4832868617113704025
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4449285730415164964}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.005218029, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 323603141038996859}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1479033192137880944
+--- !u!114 &1564977623959976769
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4449285730415164964}
+  m_GameObject: {fileID: 3178833461811852569}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1f3191fd51d1a32408b437fdaabed7f6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::JumpBreakBlock
-  minBreakImpactSpeed: 0
+  minBreakImpactSpeed: 0.5
   breakEffectPrefab: {fileID: 0}
 --- !u!1 &7291269732768042411
 GameObject:
@@ -195,9 +164,8 @@ GameObject:
   m_Component:
   - component: {fileID: 323603141038996859}
   - component: {fileID: 448481698294471107}
-  - component: {fileID: -2740131838237490778}
   m_Layer: 0
-  m_Name: Breakable Block
+  m_Name: Breakable Block (2)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -212,12 +180,11 @@ Transform:
   m_GameObject: {fileID: 7291269732768042411}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 6.870863, y: 5.4909782, z: 0}
+  m_LocalPosition: {x: 8.470001, y: 5.46, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 5361074020226618956}
-  - {fileID: 4832868617113704025}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &448481698294471107
@@ -280,17 +247,3 @@ SpriteRenderer:
   m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!114 &-2740131838237490778
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7291269732768042411}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1f3191fd51d1a32408b437fdaabed7f6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::JumpBreakBlock
-  minBreakImpactSpeed: 1
-  breakEffectPrefab: {fileID: 0}

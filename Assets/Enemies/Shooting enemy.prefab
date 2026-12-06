@@ -1468,6 +1468,7 @@ MonoBehaviour:
   firePoint: {fileID: 7296737672290766628}
   detectionRange: 10
   fireRate: 2
+  bounceForce: 8
 --- !u!50 &7798536060676875500
 Rigidbody2D:
   serializedVersion: 5
@@ -1494,7 +1495,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!61 &8567979365323362574
 BoxCollider2D:
   m_ObjectHideFlags: 0
